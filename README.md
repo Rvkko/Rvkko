@@ -1,6 +1,6 @@
 👋 Hi, I’m @Rvkko (Derriko Herron Jr)
 
-👀 I’m interested in Quality Assurance, Automation, and Game Development.
+👀 I’m interested in IT, Quality Assurance, Automation, and Game Development.
 
 🌱 I’m currently learning advanced automation techniques in Python and expanding my skills with Selenium, Pygame, Playwright, Cypress, and python progamming.
 
