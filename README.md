@@ -35,6 +35,12 @@ I'm an enthusiastic QA Analyst and aspiring developer crafting my path in the te
 I’m a Quality Assurance professional with a focus on automation. With each project, I blend technical skill with a user experience focus, whether it's automating tests on e-commerce platforms like Shopify or optimizing scripts for real-world applications like Weather.com.
 
 
+🛢️ Special Project: Pilot Fuel Tanker Explorer (Made for Dad ❤️)
+
+An interactive, educational 3D Pilot/Flying J gasoline tanker truck — built as a gift for my dad, who works for Pilot. Explore a full tractor-trailer fuel hauler: open the hood, work the valves and delivery hose, run a real pre-trip inspection walkthrough, watch an unloading demo, X-ray the tank compartments, and more. Works on phones, tablets, and desktops.
+
+**To run it:** download/clone this repo and open `fuel-tanker-explorer.html` in any browser (double-click works — no server or install needed).
+
 📈 Current Projects
 
 **Weather:** User Account Automation: Automating user account processes for Weather.com using Selenium and Python.
